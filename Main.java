@@ -8,7 +8,7 @@ public class Main {
         
         Scanner sc = new Scanner(System.in);
         while (true) { 
-            System.out.println("1 : deposit / 2 : withdraw / 3 : stop");
+            System.out.println("1 : deposit /  2 : withdraw / 3 : stop");
             answer = sc.nextInt();
             if (answer == 3) System.exit(0);
             
